@@ -2,21 +2,25 @@
 const services = [
   {
     title: 'Psicanálise Clínica',
+    link: '/psicanalise/',
     description: 'Vá além do alívio imediato dos sintomas. Pela fala livre, examinamos os padrões inconscientes que travam sua vida. O trabalho analítico vai para a origem do sofrimento, não só para os sintomas.',
     icon: 'i-lucide-brain-circuit'
   },
   {
     title: 'Psicologia Transpessoal',
+    link: '/transpessoal/',
     description: 'Uma visão integral do ser humano. Unimos a psicologia científica à dimensão transcendental da existência e trabalhamos questões de sentido e propósito próprios.',
     icon: 'i-lucide-sparkles'
   },
   {
     title: 'Terapia de Regressão',
+    link: '/regressão/',
     description: 'Ferramenta para trabalhar bloqueios que parecem inexplicáveis. Acessamos, com segurança e no ritmo do paciente, memórias guardadas que ainda geram sofrimento hoje.',
     icon: 'i-lucide-history'
   },
   {
     title: 'Hipnose Clínica',
+    link: '/hipnose/',
     description: 'Acelere o processo de mudança comportamental. Com foco e relaxamento profundo, a hipnose atua em fobias, hábitos e controle da ansiedade.',
     icon: 'i-lucide-eye'
   }
@@ -46,13 +50,13 @@ const services = [
 
       <div class="lg:col-span-8 grid sm:grid-cols-2 gap-8">
         {services.map(service => (
-          <div class="p-12 bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 group ring-1 ring-slate-50">
+          <a href={service.link} class="block p-12 bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 group ring-1 ring-slate-50 no-underline">
             <div class="w-14 h-14 bg-brand-50 text-brand-500 rounded-full flex items-center justify-center mb-10 group-hover:bg-brand-500 group-hover:text-white transition-all">
               <span class={service.icon + " text-2xl"}></span>
             </div>
             <h3 class="heading-3 mb-6">{service.title}</h3>
             <p class="text-base sm:text-lg text-slate-600 leading-relaxed font-body">{service.description}</p>
-          </div>
+          </a>
         ))}
       </div>
     </div>

@@ -30,7 +30,7 @@ const whatsappUrl = getWhatsappUrl(pathname);
     </a>
 
     <!-- Desktop Nav -->
-    <nav class="hidden md:flex items-center gap-12">
+    <nav class="hidden lg:flex items-center gap-12">
       {menuItems.map(item => (
         <a href={item.href} class="text-label hover:text-brand-500 transition-colors">
           {item.label}
@@ -40,7 +40,7 @@ const whatsappUrl = getWhatsappUrl(pathname);
 
     <!-- Mobile Button -->
     <button 
-      class="md:hidden flex flex-col gap-1.5 p-2 relative" 
+      class="lg:hidden flex flex-col gap-1.5 p-2 relative" 
       aria-label="Abrir menu" 
       aria-expanded="false"
       aria-controls="mobile-menu"
