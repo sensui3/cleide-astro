@@ -18,3 +18,4 @@ yarn-error.log*
 # Project Management & Temp files
 GESTAO_SKILLS.md
 home.html
+.playwright-mcp/

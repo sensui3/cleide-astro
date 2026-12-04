@@ -1,2 +1,0 @@
-[    7413ms] [LOG] ✨ [Cleide Sarkis] Scripts otimizados e rastreamento de conversão carregados. @ http://localhost:4321/src/scripts/main.js:94
-[   15951ms] [WARNING] The resource http://localhost:4321/@fs/D:/01%20CLIENTES/CLEIDE%20SARKIS/cleide-astro/src/assets/cleide-sarkis-logo.svg?origWidth=643&origHeight=102&origFormat=svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4321/blog/estresse-ou-burnout/:1
