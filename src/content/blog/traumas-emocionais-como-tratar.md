@@ -52,12 +52,26 @@ O trauma complexo envolve múltiplas experiências traumáticas, em geral ligada
 
 O trauma vicário atinge quem, em profissões como psicologia, assistência social ou enfermagem, é impactado emocionalmente pelo sofrimento dos outros. A exposição constante a histórias traumáticas gera estresse intenso, ansiedade, depressão e burnout, ainda que a pessoa não tenha vivido o evento diretamente.
 
-| Tipo de Trauma | Descrição |
-|---|---|
-| Trauma Agudo | Resultado de uma única experiência perturbadora ou altamente estressante |
-| Trauma Crônico | Exposição repetida ou prolongada a eventos estressantes ou traumáticos |
-| Trauma Complexo | Múltiplas experiências traumáticas, em geral em relações interpessoais |
-| Trauma Vicário | Impacto emocional pelo sofrimento dos outros, comum em profissões de ajuda |
+<div style="display: flex; gap: 1rem; margin: 2rem 0; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem; background: #f8fafc;">
+    <h4 style="color: #1e40af; margin-top: 0;">Tipo de Trauma</h4>
+    <ul style="padding-left: 1.25rem; margin: 0; font-size: 0.95rem;">
+      <li>Trauma Agudo</li>
+      <li>Trauma Crônico</li>
+      <li>Trauma Complexo</li>
+      <li>Trauma Vicário</li>
+    </ul>
+  </div>
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem; background: #fef2f2;">
+    <h4 style="color: #991b1b; margin-top: 0;">Descrição</h4>
+    <ul style="padding-left: 1.25rem; margin: 0; font-size: 0.95rem;">
+      <li>Resultado de uma única experiência perturbadora ou altamente estressante</li>
+      <li>Exposição repetida ou prolongada a eventos estressantes ou traumáticos</li>
+      <li>Múltiplas experiências traumáticas, em geral em relações interpessoais</li>
+      <li>Impacto emocional pelo sofrimento dos outros, comum em profissões de ajuda</li>
+    </ul>
+  </div>
+</div>
 
 ## Tratamento e Recuperação
 

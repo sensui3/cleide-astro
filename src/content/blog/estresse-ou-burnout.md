@@ -22,13 +22,28 @@ A Organização Mundial da Saúde (OMS) inclui o burnout na Classificação Inte
 
 ## Diferenças entre estresse e burnout
 
-| Estresse comum | Burnout |
-|---|---|
-| Surgido por uma demanda específica | Surgido por exposição prolongada a condições de trabalho inadequadas |
-| Melhora com repouso e lazer | Persiste mesmo em férias e fins de semana |
-| Cansaço, mas ainda há energia para reagir | Exaustão que não passa com sono |
-| Ansiedade relacionada a prazos e entregas | Desencanto, cinismo e desapego em relação ao trabalho |
-| Sensação de pressão, mas ainda há envolvimento | Sensação de vazio e perda de realização pessoal |
+<div style="display: flex; gap: 2rem; margin: 2rem 0; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.5rem; background: #f8fafc;">
+    <h4 style="color: #1e40af; margin-top: 0;">Estresse comum</h4>
+    <ul style="padding-left: 1.25rem; margin: 0;">
+      <li>Surgido por uma demanda específica</li>
+      <li>Melhora com repouso e lazer</li>
+      <li>Cansaço, mas ainda há energia para reagir</li>
+      <li>Ansiedade relacionada a prazos e entregas</li>
+      <li>Sensação de pressão, mas ainda há envolvimento</li>
+    </ul>
+  </div>
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.5rem; background: #fef2f2;">
+    <h4 style="color: #991b1b; margin-top: 0;">Burnout</h4>
+    <ul style="padding-left: 1.25rem; margin: 0;">
+      <li>Surgido por exposição prolongada a condições de trabalho inadequadas</li>
+      <li>Persiste mesmo em férias e fins de semana</li>
+      <li>Exaustão que não passa com sono</li>
+      <li>Desencanto, cinismo e desapego em relação ao trabalho</li>
+      <li>Sensação de vazio e perda de realização pessoal</li>
+    </ul>
+  </div>
+</div>
 
 ## Exemplos concretos de rotina: estresse vs. burnout
 
@@ -52,13 +67,22 @@ O estresse passa quando a pressão acaba. O burnout permanece mesmo quando a dem
 
 Algumas profissões e ambientes de trabalho expõem mais quem neles atua ao risco de burnout:
 
-* Professores, com carga horária extensa, baixa autonomia e pressão constante por resultados;
-* Profissionais de saúde, como médicos, enfermeiros e técnicos, que lidam com sofrimento, escalas exaustivas e decisões de vida ou morte;
-* Policiais e bombeiros, expostos a situações de risco e a uma cultura que desencoraja a expressão de vulnerabilidade;
-* Bancários e profissionais do setor financeiro, submetidos a metas agressivas e controle rígido de desempenho;
-* Trabalhadores de tecnologia e call center, com monitoramento constante, metas quantitativas e pouca pausa entre tarefas.
+### Por categoria profissional
 
-Além da profissão, aumentam o risco a falta de reconhecimento, a liderança autoritária, a ausência de feedback, a sobrecarga de funções e a dificuldade de separar vida profissional e pessoal, especialmente no trabalho remoto, onde os limites entre casa e escritório se tornam difusos.
+* **Professores:** carga horária extensa, baixa autonomia e pressão constante por resultados;
+* **Profissionais de saúde:** médicos, enfermeiros e técnicos que lidam com sofrimento, escalas exaustivas e decisões de vida ou morte;
+* **Policiais e bombeiros:** situações de risco e cultura que desencoraja a expressão de vulnerabilidade;
+* **Bancários e setor financeiro:** metas agressivas e controle rígido de desempenho;
+* **Tecnologia e call center:** monitoramento constante, metas quantitativas e pouca pausa entre tarefas.
+
+### Por fator organizacional
+
+Além da profissão, aumentam o risco:
+
+* Falta de reconhecimento pelo trabalho realizado;
+* Liderança autoritária e ausência de feedback;
+* Sobrecarga de funções sem correspondência de recursos;
+* Dificuldade de separar vida profissional e pessoal, especialmente no trabalho remoto, onde os limites entre casa e escritório se tornam difusos.
 
 ## O que acontece se o burnout não for tratado
 

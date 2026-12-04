@@ -58,18 +58,38 @@ Preocupação constante com o desempenho e com a própria saúde agrava o estres
 
 Dificuldade para adormecer ou manter o sono realimenta a exaustão e todos os demais sintomas.
 
-| Sinais de Burnout | Descrição |
-|---|---|
-| Desânimo | Falta de motivação para trabalhar e interagir com colegas |
-| Baixa autoestima | Sentimento de fracasso e pensamentos negativos |
-| Falta de criatividade | Dificuldade em gerar novas ideias e soluções |
-| Problemas cognitivos | Dificuldade de memória e concentração |
-| Exaustão | Cansaço constante sem razão aparente |
-| Escapismo | Busca por distrações para evitar o estresse do trabalho |
-| Irritabilidade | Aumento de conflitos e dificuldade em formar relações |
-| Sistema imunológico enfraquecido | Maior suscetibilidade a doenças |
-| [Ansiedade](/blog/psicanalista-no-tratamento-da-ansiedade/) | Preocupação constante com desempenho e saúde |
-| Insônia | Dificuldade para adormecer ou manter o sono |
+<div style="display: flex; gap: 1rem; margin: 2rem 0; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem; background: #f8fafc;">
+    <h4 style="color: #1e40af; margin-top: 0;">Sinais de Burnout</h4>
+    <ul style="padding-left: 1.25rem; margin: 0; font-size: 0.95rem;">
+      <li>Desânimo</li>
+      <li>Baixa autoestima</li>
+      <li>Falta de criatividade</li>
+      <li>Problemas cognitivos</li>
+      <li>Exaustão constante</li>
+      <li>Escapismo</li>
+      <li>Irritabilidade</li>
+      <li>Sistema imunológico enfraquecido</li>
+      <li><a href="/blog/psicanalista-no-tratamento-da-ansiedade/" style="color: #1e40af;">Ansiedade</a></li>
+      <li>Insônia</li>
+    </ul>
+  </div>
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem; background: #fef2f2;">
+    <h4 style="color: #991b1b; margin-top: 0;">Descrição</h4>
+    <ul style="padding-left: 1.25rem; margin: 0; font-size: 0.95rem;">
+      <li>Falta de motivação para trabalhar e interagir com colegas</li>
+      <li>Sentimento de fracasso e pensamentos negativos</li>
+      <li>Dificuldade em gerar novas ideias e soluções</li>
+      <li>Dificuldade de memória e concentração</li>
+      <li>Cansaço constante sem razão aparente</li>
+      <li>Busca por distrações para evitar o estresse do trabalho</li>
+      <li>Aumento de conflitos e dificuldade em formar relações</li>
+      <li>Maior suscetibilidade a doenças</li>
+      <li>Preocupação constante com desempenho e saúde</li>
+      <li>Dificuldade para adormecer ou manter o sono</li>
+    </ul>
+  </div>
+</div>
 
 ## Estratégias de Prevenção
 

@@ -64,12 +64,26 @@ O tratamento da fobia social tem prognóstico favorável quando iniciado precoce
 * Técnicas de regulação: treinamento de respiração e relaxamento para atenuar o disparo fisiológico em momentos de exposição;
 * Acompanhamento psiquiátrico: quando a ansiedade antecipatória é paralisante, o suporte farmacológico auxilia na estabilização inicial para viabilizar o avanço da análise.
 
-| Sintomas Físicos | Sintomas Emocionais e Comportamentais |
-|---|---|
-| Sudorese excessiva e rubor | Medo intenso de avaliação negativa |
-| Tremores e palpitações | Esquiva de reuniões e eventos |
-| Desconforto gástrico | Isolamento progressivo |
-| Tensão muscular crônica | Autocrítica severa após interações |
+<div style="display: flex; gap: 2rem; margin: 2rem 0; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.5rem; background: #f8fafc;">
+    <h4 style="color: #1e40af; margin-top: 0;">Sintomas Físicos</h4>
+    <ul style="padding-left: 1.25rem; margin: 0;">
+      <li>Sudorese excessiva e rubor</li>
+      <li>Tremores e palpitações</li>
+      <li>Desconforto gástrico</li>
+      <li>Tensão muscular crônica</li>
+    </ul>
+  </div>
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.5rem; background: #fef2f2;">
+    <h4 style="color: #991b1b; margin-top: 0;">Sintomas Emocionais e Comportamentais</h4>
+    <ul style="padding-left: 1.25rem; margin: 0;">
+      <li>Medo intenso de avaliação negativa</li>
+      <li>Esquiva de reuniões e eventos</li>
+      <li>Isolamento progressivo</li>
+      <li>Autocrítica severa após interações</li>
+    </ul>
+  </div>
+</div>
 
 ---
 

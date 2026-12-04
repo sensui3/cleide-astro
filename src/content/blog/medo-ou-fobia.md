@@ -20,8 +20,26 @@ O mecanismo de defesa natural pode sofrer distorções causadas por experiência
 
 ### Diferenças Fundamentais
 
-* Medo natural: surge diante de perigo real, guarda proporção com a situação, diminui assim que a ameaça cessa e não impede a rotina da pessoa.
-* Fobia: é disparada por situações ou objetos inofensivos (como insetos pequenos ou espaços fechados), gera reações fisiológicas agudas de pânico, persiste no tempo e impõe restrições severas ao cotidiano.
+<div style="display: flex; gap: 2rem; margin: 2rem 0; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.5rem; background: #f8fafc;">
+    <h4 style="color: #1e40af; margin-top: 0;">Medo natural</h4>
+    <ul style="padding-left: 1.25rem; margin: 0;">
+      <li>Surge diante de perigo real</li>
+      <li>Guarda proporção com a situação</li>
+      <li>Diminui assim que a ameaça cessa</li>
+      <li>Não impede a rotina da pessoa</li>
+    </ul>
+  </div>
+  <div style="flex: 1; min-width: 280px; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.5rem; background: #fef2f2;">
+    <h4 style="color: #991b1b; margin-top: 0;">Fobia</h4>
+    <ul style="padding-left: 1.25rem; margin: 0;">
+      <li>Disparada por situações ou objetos inofensivos</li>
+      <li>Gera reações fisiológicas agudas de pânico</li>
+      <li>Persiste no tempo</li>
+      <li>Impõe restrições severas ao cotidiano</li>
+    </ul>
+  </div>
+</div>
 
 ## Exemplos Práticos no Dia a Dia
 
