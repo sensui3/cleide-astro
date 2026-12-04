@@ -1,0 +1,52 @@
+---
+import TratamentoLayout from '../layouts/TratamentoLayout.astro';
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "MedicalTherapy",
+  "name": "Terapia de Regressão",
+  "description": "Terapia voltada à recuperação e elaboração de eventos passados e memórias reprimidas no inconsciente, conduzida pela Dra. Cleide Sarkis em São Paulo.",
+  "provider": {
+    "@type": "MedicalOrganization",
+    "name": "Dra. Cleide Sarkis",
+    "url": "https://cleidesarkis.com.br",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenida Paulista, 509",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    }
+  }
+};
+---
+
+<TratamentoLayout
+  title="Terapia de Regressão | Cleide Sarkis"
+  description="Terapia de regressão para acessar memórias reprimidas e elaborar traumas do passado. Atendimento da Dra. Cleide Sarkis na Avenida Paulista, SP."
+  heroTitle="Terapia de Regressão"
+  heroText="Acesso a memórias reprimidas e elaboração de traumas do passado para ressignificar o sofrimento no presente."
+  structuredData={structuredData}
+>
+  <p>
+    A terapia de regressão é uma modalidade psicoterapêutica voltada para a recuperação e elaboração de eventos passados e memórias reprimidas no inconsciente. Seu objetivo é identificar as origens afetivas de sintomas como ansiedade difusa, somatizações e distúrbios crônicos do sono.
+  </p>
+
+  <h2>Como funciona a sessão?</h2>
+  <p>
+    Em um ambiente de contenção e acolhimento, o paciente é guiado a revisitar lembranças de forma protegida, para ressignificar episódios que ainda geram impacto emocional. A regressão pode ser conduzida com ou sem hipnose clínica, conforme a necessidade clínica de cada pessoa.
+  </p>
+
+  <h2>Para quem é indicada?</h2>
+  <ul>
+    <li>Sintomas físicos ou emocionais sem causa médica identificável;</li>
+    <li>Medos e fobias de origem desconhecida;</li>
+    <li>Traumas e marcas de episódios antigos da infância;</li>
+    <li>Padrões repetitivos que dificultam relacionamentos e escolhas.</li>
+  </ul>
+
+  <h2>Abordagens associadas</h2>
+  <p>
+    A regressão integra o plano terapêutico com a escuta psicanalítica e, quando indicado, a hipnose clínica e a psicoterapia transpessoal, organizadas em etapas a partir da demanda do paciente.
+  </p>
+</TratamentoLayout>

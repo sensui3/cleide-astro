@@ -1,0 +1,52 @@
+---
+import TratamentoLayout from '../layouts/TratamentoLayout.astro';
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "MedicalTherapy",
+  "name": "Psicoterapia Transpessoal",
+  "description": "Psicoterapia transpessoal para crises existenciais e busca por sentido próprio, conduzida pela Dra. Cleide Sarkis em São Paulo.",
+  "provider": {
+    "@type": "MedicalOrganization",
+    "name": "Dra. Cleide Sarkis",
+    "url": "https://cleidesarkis.com.br",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenida Paulista, 509",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    }
+  }
+};
+---
+
+<TratamentoLayout
+  title="Psicoterapia Transpessoal | Cleide Sarkis"
+  description="Psicoterapia transpessoal para acolher crises existenciais e a busca por sentido próprio. Atendimento da Dra. Cleide Sarkis na Avenida Paulista, SP."
+  heroTitle="Psicoterapia Transpessoal"
+  heroText="Acolhimento de crises existenciais e busca por sentido, integrando corpo, mente e espírito."
+  structuredData={structuredData}
+>
+  <p>
+    A psicoterapia transpessoal amplia o cuidado clínico ao acolher crises existenciais, a busca por sentido próprio e questões que vão além dos sintomas imediatos. Em momentos em que valores e objetivos de vida entram em colapso, o processo terapêutico ajuda a reorganizar prioridades e restabelecer um propósito autêntico.
+  </p>
+
+  <h2>Como funciona a sessão?</h2>
+  <p>
+    O atendimento parte da demanda do paciente e se organiza em etapas, integrando a investigação psicanalítica com recursos corporais e de expansão de consciência, sempre com rigor ético e sigilo absoluto.
+  </p>
+
+  <h2>Para quem é indicada?</h2>
+  <ul>
+    <li>Crises existenciais e busca por propósito de vida;</li>
+    <li>Desconexão com valores e objetivos pessoais;</li>
+    <li>Questões espirituais e de transcendência no contexto terapêutico;</li>
+    <li>Complemento à psicanálise no tratamento de ansiedade e depressão.</li>
+  </ul>
+
+  <h2>Formação da terapeuta</h2>
+  <p>
+    A Dra. Cleide Sarkis possui especialização em Psicoterapia Transpessoal, com mais de 35 anos de prática clínica em psicanálise, hipnose clínica e psicoterapia em São Paulo.
+  </p>
+</TratamentoLayout>

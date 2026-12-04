@@ -1,0 +1,53 @@
+---
+import TratamentoLayout from '../layouts/TratamentoLayout.astro';
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "MedicalTherapy",
+  "name": "Hipnose Clínica",
+  "description": "Hipnose clínica para fobias, ansiedade, controle de hábitos e traumas, conduzida pela Dra. Cleide Sarkis em São Paulo.",
+  "provider": {
+    "@type": "MedicalOrganization",
+    "name": "Dra. Cleide Sarkis",
+    "url": "https://cleidesarkis.com.br",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenida Paulista, 509",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    }
+  }
+};
+---
+
+<TratamentoLayout
+  title="Hipnose Clínica | Cleide Sarkis"
+  description="Hipnose clínica para tratar fobias, ansiedade, controle de hábitos e traumas. Atendimento da Dra. Cleide Sarkis na Avenida Paulista, SP."
+  heroTitle="Hipnose Clínica"
+  heroText="Estado de foco e relaxamento profundo para tratar fobias, ansiedade e traumas com segurança."
+  structuredData={structuredData}
+>
+  <p>
+    A hipnose clínica é uma ferramenta reconhecida pelos conselhos profissionais de saúde que induz um estado de concentração focada e relaxamento muscular profundo. O paciente permanece consciente e no controle durante toda a intervenção.
+  </p>
+
+  <h2>Como funciona a sessão?</h2>
+  <p>
+    Por meio de técnicas de respiração e sugestões terapêuticas, a hipnose auxilia na dessensibilização de memórias traumáticas, controle da ansiedade fisiológica, regulação do sono e interrupção do ciclo do "medo de ter medo" nas crises de pânico.
+  </p>
+
+  <h2>Para quem é indicada?</h2>
+  <ul>
+    <li>Fobias e medos específicos;</li>
+    <li>Ansiedade e crises de pânico;</li>
+    <li>Controle de hábitos e compulsões;</li>
+    <li>Distúrbios do sono e tensão muscular;</li>
+    <li>Traumas e memórias bloqueadas.</li>
+  </ul>
+
+  <h2>Segurança</h2>
+  <p>
+    A hipnose não anula a vontade nem suspende o julgamento moral do indivíduo. É um estado de concentração ampliada, semelhante ao envolvimento profundo na leitura ou em uma tarefa criativa, conduzido por profissional com especialização em hipnoterapia.
+  </p>
+</TratamentoLayout>

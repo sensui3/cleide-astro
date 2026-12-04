@@ -9,6 +9,7 @@ Disallow: /tmp/
 Disallow: /temp/
 Disallow: /*.php$
 Disallow: /cgi-bin/
+Disallow: /~partytown/
 Disallow: /wp-admin/
 Disallow: /wp-login.php
 Disallow: /xmlrpc.php
@@ -18,6 +19,7 @@ Disallow: /config/
 Disallow: /.env
 Disallow: /.git
 Disallow: /.svn
+Disallow: /~partytown/
 
 # Permissão explícita para motores de busca e agentes de IA (GEO / AEO)
 User-agent: Googlebot

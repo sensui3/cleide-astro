@@ -18,6 +18,10 @@
 /author/cleidesarkis/ / 301
 /author/equipe/page/2/ / 301
 
+# Versões com acento redirecionam para a página canônica (sem acento)
+/psicanálise/ /psicanalise/ 301
+/psicanálise /psicanalise/ 301
+
 # Migração dos 12 artigos legados da raiz para /blog/ (301 permanente)
 /como-esta-a-sua-cuca-voce-sabe/ /blog/como-esta-a-sua-cuca-voce-sabe/ 301
 /como-esta-a-sua-cuca-voce-sabe /blog/como-esta-a-sua-cuca-voce-sabe/ 301
