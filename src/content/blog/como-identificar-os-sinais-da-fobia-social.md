@@ -21,12 +21,14 @@ O transtorno costuma despontar na adolescência, período de intensa busca por p
 A ansiedade social costuma se manifestar tanto em sintomas emocionais quanto fisiológicos:
 
 ### Sintomas Corporais
+
 * Rubor facial súbito e sudorese intensa;
 * Tremores nas mãos ou na voz ao falar;
 * Taquicardia e desconforto gastrointestinal;
 * Tensão muscular contínua antes de encontros e eventos.
 
 ### Sintomas Comportamentais
+
 * Antecipação ansiosa com dias de antecedência para eventos sociais;
 * Cancelamento recorrente de compromissos por receio de exposição;
 * Esquiva de situações em que haja necessidade de comer, assinar documentos ou discursar diante de outros;
@@ -48,17 +50,19 @@ Em muitos casos, o quadro evolui para comorbidades secundárias, como depressão
 
 ## Fatores Determinantes
 
-* **Fatores biológicos:** histórico familiar de ansiedade e hipersensibilidade do circuito de medo cerebral;
-* **Experiências infantis:** episódios marcantes de humilhação, rejeição escolar (bullying) ou cobranças parentais severas;
-* **Modelos relacionais:** famílias com padrões excessivamente críticos ou que desestimulam a autonomia da criança.
+O surgimento envolve a interação de diferentes origens:
+
+* Aspectos biológicos: histórico familiar de ansiedade e hipersensibilidade do circuito de medo cerebral;
+* Experiências infantis: episódios marcantes de humilhação, rejeição escolar (bullying) ou cobranças parentais severas;
+* Modelos relacionais: famílias com padrões excessivamente críticos ou que desestimulam a autonomia da criança.
 
 ## Caminhos Terapêuticos
 
 O tratamento da fobia social tem prognóstico favorável quando iniciado precocemente:
 
-* **Psicanálise e psicoterapia:** ajudam o paciente a identificar a origem das autocríticas inconscientes, reelaborar traumas de humilhação e reconstruir a segurança diante do olhar do outro;
-* **Técnicas de regulação:** treinamento de respiração e relaxamento para atenuar o disparo fisiológico em momentos de exposição;
-* **Acompanhamento psiquiátrico:** quando a ansiedade antecipatória é paralisante, o suporte farmacológico auxilia na estabilização inicial para viabilizar o avanço da análise.
+* Psicanálise e psicoterapia: ajudam o paciente a identificar a origem das autocríticas inconscientes, reelaborar traumas de humilhação e reconstruir a segurança diante do olhar do outro;
+* Técnicas de regulação: treinamento de respiração e relaxamento para atenuar o disparo fisiológico em momentos de exposição;
+* Acompanhamento psiquiátrico: quando a ansiedade antecipatória é paralisante, o suporte farmacológico auxilia na estabilização inicial para viabilizar o avanço da análise.
 
 | Sintomas Físicos | Sintomas Emocionais e Comportamentais |
 |---|---|
@@ -66,5 +70,11 @@ O tratamento da fobia social tem prognóstico favorável quando iniciado precoce
 | Tremores e palpitações | Esquiva de reuniões e eventos |
 | Desconforto gástrico | Isolamento progressivo |
 | Tensão muscular crônica | Autocrítica severa após interações |
+
+---
+
+*Dra. Cleide Salem Sarkis*  
+Psicóloga e Psicanalista  
+Atendimento clínico especializado em ansiedade social e fobias há mais de 35 anos em São Paulo e online.
 
 Textos relacionados: [Diferença Entre Medo e Fobia](/blog/medo-ou-fobia/) e [O Trabalho Psicanalítico na Ansiedade](/blog/psicanalista-no-tratamento-da-ansiedade/).

@@ -10,9 +10,11 @@ draft: false
 
 ## Burnout: Esgotamento que vem do Trabalho
 
-A **Organização Mundial da Saúde (OMS)** reconhece o burnout como doença relacionada ao trabalho, incluída na Classificação Internacional de Doenças (CID-11). Trata-se de esgotamento extremo provocado por estresse crônico no ambiente profissional. Professores, médicos, enfermeiros, policiais, bombeiros e bancários estão entre os mais expostos, mas qualquer trabalhador pode ser acometido.
+A Organização Mundial da Saúde (OMS) reconhece o burnout como doença relacionada ao trabalho, incluída na Classificação Internacional de Doenças (CID-11). Trata-se de esgotamento extremo provocado por estresse crônico no ambiente profissional. Professores, médicos, enfermeiros, policiais, bombeiros e bancários estão entre os mais expostos, mas qualquer trabalhador pode ser acometido.
 
 O burnout surge da interação contínua com condições de trabalho inadequadas ou exaustivas. Falta de recursos, cobranças excessivas, relações complicadas com colegas e superiores, problemas recorrentes com o RH: tudo isso gera desgaste físico e emocional.
+
+Diferente do estresse comum, que cede com alguns dias de repouso ou lazer, o burnout persiste mesmo nas férias ou fins de semana, acompanhado de sensação de esvaziamento, apatia e perda total da realização pessoal.
 
 ## Os Sinais do Burnout
 
@@ -85,4 +87,16 @@ Superar o burnout exige acompanhamento psicológico para ressignificar a relaç�
 
 O afastamento temporário das atividades laborais, previsto em lei, é muitas vezes necessário para a recuperação adequada. A reintegração deve ser gradual e acompanhada, com adaptações no ambiente quando preciso.
 
-Identificar os sinais impede que a condição avance. Sintomas persistentes — mudanças significativas no bem-estar, queda de desempenho, desânimo prolongado — justificam buscar ajuda médica ou psicológica. Entenda o papel da [liderança na saúde mental](/blog/lideranca-ou-nivelamento/) e como o [psicanalista acompanha o tratamento da ansiedade](/blog/psicanalista-no-tratamento-da-ansiedade/), quadro frequente em quem enfrenta burnout.
+### Como a psicanálise ajuda no burnout
+
+A psicanálise investiga a relação subjetiva com o trabalho: a autoexigência desmedida, a dificuldade de recusar demandas, a busca por validação externa e o receio de falhar. Pela fala livre, o paciente nomeia os conflitos inconscientes que sustentam a sobrecarga e reconstrói sua autonomia para impor limites sem sentir que seu valor profissional depende de esgotar-se.
+
+Identificar os sinais impede que a condição avance. Sintomas persistentes, mudanças significativas no bem-estar, queda de desempenho, desânimo prolongado justificam buscar ajuda médica ou psicológica. Entenda o papel da [liderança na saúde mental](/blog/lideranca-ou-nivelamento/) e como o [psicanalista acompanha o tratamento da ansiedade](/blog/psicanalista-no-tratamento-da-ansiedade/), quadro frequente em quem enfrenta burnout.
+
+---
+
+*Dra. Cleide Salem Sarkis*  
+Psicóloga e Psicanalista  
+Atendimento clínico especializado em ansiedade e esgotamento profissional há mais de 35 anos em São Paulo e online.
+
+Textos relacionados: [A importância do psicanalista no tratamento da ansiedade](/blog/psicanalista-no-tratamento-da-ansiedade/) e [Cleide Salem Sarkis Liderança e Nivelamento?](/blog/lideranca-ou-nivelamento/).

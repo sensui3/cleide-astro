@@ -16,7 +16,7 @@ Se você se identifica com essa busca por respostas, entenda melhor [como está 
 
 Há três razões comuns para a demora em buscar ajuda.
 
-O estigma ainda existe. Buscar ajuda psicológica ainda associa socialmente a "fraqueza" ou "loucura", quando o movimento real é o inverso: [cuidar da saúde mental](/blog/como-identificar-os-sinais-da-fobia-social/) exige autoconhecimento e coragem.
+O estigma ainda existe. Buscar ajuda psicológica ainda associa socialmente a "fraqueza" ou "loucura", quando o movimento real é o inverso: cuidar da saúde mental exige autoconhecimento e coragem.
 
 O sofrimento é normalizado. Frases como "é normal estar estressado" ou "todo mundo tem ansiedade" fazem a pessoa minimizar o próprio estado e perder o ponto em que ele ultrapassou o limite saudável.
 
@@ -28,7 +28,7 @@ Reações excessivas para a situação que as provoca são um dos indicadores ma
 
 Você chora por motivos que parecem pequenos? Tem explosões de raiva que surpreendem até você mesmo? Quando a emoção não corresponde ao estímulo, geralmente há algo mais profundo em jogo: trauma não processado, estresse acumulado ou padrões emocionais construídos ao longo do tempo.
 
-Oscilações de humor intensas sem razão aparente — alegria a tristeza profunda em questão de horas — interferem na capacidade de manter relacionamentos estáveis e cumprir o dia a dia.
+Oscilações de humor intensas sem razão aparente, alegria a tristeza profunda em questão de horas, interferem na capacidade de manter relacionamentos estáveis e cumprir o dia a dia.
 
 Há ainda o oposto, e é mais sutil: a incapacidade de identificar e nomear o que se sente. Pessoas que se descrevem "entorpecidas" ou sem palavras para os próprios sentimentos também se beneficiam da terapia, que treina essa nomeação.
 
@@ -50,7 +50,7 @@ Dor emocional que não se sabe processar vira mecanismo de fuga.
 
 Beber com mais frequência para "relaxar", usar cannabis para "desacelerar", recorrer a outras substâncias para modular o humor: o corpo está tentando automedicar uma dor subjacente. A automedicação mascara o sintoma sem tocar a causa, e com o tempo adiciona uma dependência à camada de problemas já existente.
 
-Comer compulsivamente, comprar em excesso, jogos, uso problemático de redes sociais ou pornografia, exercício em quantidade exagerada — qualquer comportamento em excesso pode funcionar como evitação de sentimentos desconfortáveis.
+Comer compulsivamente, comprar em excesso, jogos, uso problemático de redes sociais ou pornografia, exercício em quantidade exagerada, qualquer comportamento em excesso é evitação de sentimentos desconfortáveis.
 
 Procrastinação crônica com ansiedade significativa raramente é falta de disciplina. Costuma ser esquiva do medo de fracassar, do perfeccionismo ou de outras questões que o trabalho terapêutico pode tocar.
 
@@ -86,12 +86,34 @@ Dormir demais como fuga, dormir de menos por preocupação, acordar exausto, per
 
 ## Sinal 7: Você Se Sente Preso e Não Consegue Imaginar o Futuro
 
-A sensação de estar estagnado, de repetir os mesmos ciclos sem saída, é um dos sinais mais ignorados — e um dos mais centrais no consultório.
+A sensação de estar estagnado, de repetir os mesmos ciclos sem saída, é um dos sinais mais ignorados, e um dos mais centrais no consultório.
 
 É comum a pessoa não saber explicar por que tudo parece sem rumo, por que não sente vontade de planejar nada, por que o futuro se apresenta vazio. Essa ausência de projeção costuma estar ligada a desânimo acumulado ou a padrões inconscientes que se repetem. A terapia não entrega um plano pronto; ajuda a enxergar o que prende.
 
 ## O Que Fazer com Esses Sinais
 
-Nenhum desses sinais isolado fecha diagnóstico. Reunidos, eles indicam que o sofrimento pede escuta qualificada. Procurar um psicólogo ou psicanalista é o passo seguinte — e não é preciso estar em crise para isso.
+Nenhum desses sinais isolado fecha diagnóstico. Reunidos, eles indicam que o sofrimento pede escuta qualificada. Procurar um psicólogo ou psicanalista é o passo seguinte, e não é preciso estar em crise para isso.
 
 Se você se reconheceu em vários sinais, entenda melhor a [diferença entre medo e fobia](/blog/medo-ou-fobia/) e como o [tratamento psicanalítico da ansiedade](/blog/psicanalista-no-tratamento-da-ansiedade/) funciona.
+
+## Perguntas Frequentes
+
+**Preciso estar em crise para começar a terapia?**
+Não. A terapia pode ser iniciada quando você percebe que algo não vai bem, mesmo sem um quadro agudo. A intervenção precoce evita a cronificação do sofrimento.
+
+**A terapia online funciona?**
+Sim. Sessões por videoconferência oferecem a mesma escuta técnica para quem tem dificuldades de locomoção ou prefere o acolhimento de casa.
+
+**Quanto tempo dura o tratamento?**
+O tempo varia conforme a intensidade do quadro e os objetivos de cada pessoa. Alguns casos demandam alguns meses; outros, um acompanhamento mais longo para elaboração profunda.
+
+**E se eu não souber o que falar nas sessões?**
+Não há roteiro rígido. O papel do terapeuta é ajudar você a encontrar o que é relevante. Mesmo o silêncio ou a aparente falta de assunto podem conter material importante para o trabalho analítico.
+
+---
+
+*Dra. Cleide Salem Sarkis*  
+Psicóloga e Psicanalista  
+Atendimento clínico com escuta ética e sigilo há mais de 35 anos em São Paulo e online.
+
+Textos relacionados: [Um grito de ajuda: quando pedir apoio é um ato de coragem](/blog/um-grito-de-ajuda/), [Como está a sua saúde mental?](/blog/como-esta-a-sua-cuca-voce-sabe/) e [A importância do psicanalista no tratamento da ansiedade](/blog/psicanalista-no-tratamento-da-ansiedade/).

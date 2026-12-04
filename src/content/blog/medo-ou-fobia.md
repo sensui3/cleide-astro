@@ -20,28 +20,31 @@ O mecanismo de defesa natural pode sofrer distorções causadas por experiência
 
 ### Diferenças Fundamentais
 
-* **Medo natural:** surge diante de perigo real, guarda proporção com a situação, diminui assim que a ameaça cessa e não impede a rotina da pessoa.
-* **Fobia:** é disparada por situações ou objetos inofensivos (como insetos pequenos ou espaços fechados), gera reações fisiológicas agudas de pânico, persiste no tempo e impõe restrições severas ao cotidiano.
+* Medo natural: surge diante de perigo real, guarda proporção com a situação, diminui assim que a ameaça cessa e não impede a rotina da pessoa.
+* Fobia: é disparada por situações ou objetos inofensivos (como insetos pequenos ou espaços fechados), gera reações fisiológicas agudas de pânico, persiste no tempo e impõe restrições severas ao cotidiano.
 
 ## Exemplos Práticos no Dia a Dia
 
-Em situações de **medo adaptativo**, a reação é condizente com o contexto:
+Em situações de medo adaptativo, a reação é condizente com o contexto:
+
 * Redobrar a atenção ao caminhar por uma rua escura e deserta;
 * Afastar-se com cautela ao encontrar um animal solto e agressivo;
 * Sentir desconforto durante uma turbulência em voo, mantendo a capacidade de respirar e aguardar o pouso.
 
-Na **fobia**, a resposta foge ao controle racional:
-* **Aerofobia:** recusa taxativa de viajar de avião, mesmo sem risco iminente, prejudicando compromissos pessoais ou profissionais;
-* **Aracnofobia:** crises agudas de ansiedade provocadas por fotos, ilustrações ou a simples menção a aranhas;
-* **Fobia social:** medo intenso de julgamento, críticas ou exposição em público, resultando em esquiva de encontros e isolamento;
-* **Claustrofobia:** pavor paralisante ao entrar em elevadores, transportes coletivos ou salas pequenas.
+Na fobia, a resposta foge ao controle racional:
+
+* Aerofobia: recusa taxativa de viajar de avião, mesmo sem risco iminente, prejudicando compromissos pessoais ou profissionais;
+* Aracnofobia: crises agudas de ansiedade provocadas por fotos, ilustrações ou a simples menção a aranhas;
+* Fobia social: medo intenso de julgamento, críticas ou exposição em público, resultando em esquiva de encontros e isolamento;
+* Claustrofobia: pavor paralisante ao entrar em elevadores, transportes coletivos ou salas pequenas.
 
 ## Como a Fobia Afeta o Cotidiano
 
 Quando a ansiedade fóbica se instala, a pessoa desenvolve manobras complexas para evitar qualquer contato com o objeto temido:
-1. **Rituais de esquiva:** trajetos alterados, recusa de convites e checagens constantes que drenam energia;
-2. **Desgaste psíquico e físico:** estado constante de hipervigilância que compromete o sono e o humor;
-3. **Restrição da autonomia:** perda de oportunidades de trabalho, viagens e convivência afetiva em razão do medo.
+
+1. Rituais de esquiva: trajetos alterados, recusa de convites e checagens constantes que drenam energia;
+2. Desgaste psíquico e físico: estado constante de hipervigilância que compromete o sono e o humor;
+3. Restrição da autonomia: perda de oportunidades de trabalho, viagens e convivência afetiva em razão do medo.
 
 ## Sinais de Alerta
 
@@ -53,13 +56,15 @@ Quando a ansiedade fóbica se instala, a pessoa desenvolve manobras complexas pa
 ## Fatores Associados
 
 O surgimento de quadros fóbicos envolve a interação de diferentes origens:
-* **Aspectos biológicos:** histórico familiar de transtornos de ansiedade e sensibilidade neurofisiológica aumentada;
-* **Fatores psicológicos:** episódios traumáticos na infância, modelos parentais excessivamente protetores ou ansiosos e dificuldades na elaboração de conflitos internos;
-* **Fatores ambientais:** períodos de estresse prolongado que reduzem a resiliência emocional do indivíduo.
+
+* Aspectos biológicos: histórico familiar de transtornos de ansiedade e sensibilidade neurofisiológica aumentada;
+* Fatores psicológicos: episódios traumáticos na infância, modelos parentais excessivamente protetores ou ansiosos e dificuldades na elaboração de conflitos internos;
+* Fatores ambientais: períodos de estresse prolongado que reduzem a resiliência emocional do indivíduo.
 
 ## O Ciclo da Evitação
 
 A fobia se autoalimenta através de um mecanismo claro:
+
 1. Diante do estímulo temido, a ansiedade sobe vertiginosamente;
 2. Ao fugir da situação, o indivíduo sente alívio imediato;
 3. O cérebro interpreta a fuga como a única forma de proteção;
@@ -69,10 +74,10 @@ A intervenção clínica quebra esse ciclo permitindo que a pessoa elabore as or
 
 ## Recursos de Tratamento
 
-* **Psicanálise:** investiga os conflitos inconscientes, traumas antigos e significados ocultos projetados no objeto fóbico;
-* **Hipnose clínica e regressão:** auxiliam na dessensibilização de memórias traumáticas e na retomada do controle emocional;
-* **Técnicas de regulação:** respiração diafragmática e aterramento para controle de sintomas agudos de ansiedade;
-* **Acompanhamento psiquiátrico:** quando a intensidade do quadro exige suporte medicamentoso para viabilizar o trabalho terapêutico.
+* Psicanálise: investiga os conflitos inconscientes, traumas antigos e significados ocultos projetados no objeto fóbico;
+* Hipnose clínica e regressão: auxiliam na dessensibilização de memórias traumáticas e na retomada do controle emocional;
+* Técnicas de regulação: respiração diafragmática e aterramento para controle de sintomas agudos de ansiedade;
+* Acompanhamento psiquiátrico: quando a intensidade do quadro exige suporte medicamentoso para viabilizar o trabalho terapêutico.
 
 O objetivo do tratamento não é eliminar o medo por completo, o que seria imprudente para a própria segurança, mas devolver a ele sua função equilibrada de alerta, para que o receio não comande as escolhas de vida.
 

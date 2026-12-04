@@ -31,14 +31,34 @@ A regressão é indicada principalmente quando sintomas físicos ou emocionais p
 A técnica guarda estreita relação com os princípios psicanalíticos: a elaboração de traumas e a verbalização de conflitos reprimidos são pilares fundamentais para a cessação dos sintomas.
 
 Benefícios frequentes do processo:
+
 * Clareza sobre a origem de bloqueios afetivos e medos específicos;
 * Liberação de afetos retidos sem descarga verbal no momento do trauma;
 * Integração consciente de acontecimentos antes fragmentados na memória.
 
 ## Critérios de Segurança e Manejo Ético
 
-O procedimento deve ser conduzido com prudência, exclusivamente por terapeutas devidamente licenciados e com formação específica na área. 
+O procedimento deve ser conduzido com prudência, exclusivamente por terapeutas devidamente licenciados e com formação específica na área.
 
 Durante a sessão, o paciente preserva a lucidez e a capacidade de interagir com o analista. A hipnose clínica não anula a vontade nem suspende o julgamento moral do indivíduo; ela representa um estado de concentração ampliada, semelhante ao envolvimento profundo na leitura de um livro ou em uma tarefa criativa.
 
-A regressão integra um plano terapêutico contínuo e requer preparação prévia de estabilização emocional. Para quadros associados a dores antigas, o acolhimento de [traumas emocionais](/blog/traumas-emocionais-como-tratar/) é indispensável. De forma mais ampla, a [psicanálise clínica](/blog/psicanalise-alem-do-diva-descubra-mitos/) sustenta a elaboração duradoura desses conteúdos.
+A regressão integra um plano terapêutico contínuo e requer preparação prévia de estabilização emocional. Para quadros associados a dores antigas, o acolhimento de [traumas emocionais](/blog/traumas-emocionais-como-tratar/) é necessário. De forma mais ampla, a [psicanálise clínica](/blog/psicanalise-alem-do-diva-descubra-mitos/) sustenta a elaboração duradoura desses conteúdos.
+
+## Quando Considerar a Terapia de Regressão
+
+A regressão pode ser indicada quando:
+
+* Sintomas físicos ou emocionais persistem sem causa médica identificável;
+* Há bloqueios afetivos que não cederam com outras abordagens;
+* Memórias de eventos difíceis permanecem reprimidas e afetam o presente;
+* Existe dificuldade de identificar a origem de medos e ansiedades difusas.
+
+O processo sempre respeita o ritmo e os limites de cada paciente, sendo conduzido de forma estruturada e segura.
+
+---
+
+*Dra. Cleide Salem Sarkis*  
+Psicóloga e Psicanalista  
+Atendimento clínico especializado em regressão terapêutica e traumas há mais de 35 anos em São Paulo e online.
+
+Textos relacionados: [Traumas emocionais: o que são, sintomas e como tratar](/blog/traumas-emocionais-como-tratar/) e [Psicanálise Além do Divã](/blog/psicanalise-alem-do-diva-descubra-mitos/).
