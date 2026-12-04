@@ -189,4 +189,11 @@
 
 .readable-content > :first-child {
   margin-top: 0;
+}
+
+/* Mobile: reserve a gutter so the floating WhatsApp button never covers text */
+@media (max-width: 767px) {
+  .readable-content {
+    padding-right: 2.25rem;
+  }
 }

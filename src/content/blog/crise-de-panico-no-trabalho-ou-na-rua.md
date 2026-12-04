@@ -91,16 +91,20 @@ O acompanhamento ajuda a compreender o que sustenta a angústia e a desenvolver 
 
 ## Perguntas frequentes
 
-**Uma crise de pânico pode matar?**
+### Uma crise de pânico pode matar?
+
 Não. Embora a sensação seja aterradora, a crise é uma resposta fisiológica de defesa e não causa parada cardíaca em pessoas com coração saudável.
 
-**Preciso ir ao pronto-socorro?**
+### Preciso ir ao pronto-socorro?
+
 Se houver dor torácica aguda que irradia para o braço esquerdo, perda de consciência ou dificuldade respiratória severa que não melhora, procure atendimento médico para descartar outras condições. Caso contrário, a crise pode ser gerenciada com as técnicas acima.
 
-**A terapia funciona para crises de pânico?**
+### A terapia funciona para crises de pânico?
+
 Sim. O acompanhamento psicanalítico e psicoterapêutico ajuda a elaborar as origens da angústia e a reduzir a frequência e intensidade das crises.
 
-**Posso usar essas técnicas no trabalho sem ninguém perceber?**
+### Posso usar essas técnicas no trabalho sem ninguém perceber?
+
 Sim. A respiração diafragmática e a ancoragem são discretas e não exigem que você se afaste do ambiente por muito tempo.
 
 ---

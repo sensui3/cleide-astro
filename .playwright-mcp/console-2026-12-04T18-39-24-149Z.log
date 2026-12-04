@@ -1,0 +1,2 @@
+[     532ms] [LOG] ✨ [Cleide Sarkis] Scripts otimizados e rastreamento de conversão carregados. @ http://localhost:4322/blog/crise-de-panico-no-trabalho-ou-na-rua/:4
+[    4033ms] [WARNING] The resource http://localhost:4322/_astro/cleide-sarkis-logo.1lnyJrPr.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4322/blog/crise-de-panico-no-trabalho-ou-na-rua/:1

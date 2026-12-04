@@ -116,22 +116,28 @@ O acompanhamento pode ocorrer presencialmente ou online, com sigilo absoluto e f
 
 ## Perguntas frequentes
 
-**Estresse e burnout são a mesma coisa?**
+### Estresse e burnout são a mesma coisa?
+
 Não. O estresse é uma reação temporária a uma pressão específica. O burnout é um esgotamento prolongado que persiste mesmo após o descanso.
 
-**Todo trabalhador estressado vai desenvolver burnout?**
+### Todo trabalhador estressado vai desenvolver burnout?
+
 Não. O burnout surge quando o estresse crônico encontra condições de trabalho inadequadas e falta de recursos para enfrentá-lo. Nem todo estresse vira burnout, mas todo burnout tem raízes em estresse não elaborado.
 
-**Preciso me afastar do trabalho para tratar o burnout?**
+### Preciso me afastar do trabalho para tratar o burnout?
+
 Nem sempre. O afastamento pode ser necessário em casos avançados, mas muitas pessoas conseguem tratar o esgotamento com limites, reorganização de rotina e acompanhamento clínico sem interromper o trabalho.
 
-**O burnout tem cura?**
+### O burnout tem cura?
+
 O burnout não é uma doença com cura imediata, mas é tratável. Com acompanhamento profissional, a pessoa se recupera, reconstrói recursos internos e aprende a lidar com o trabalho de forma mais saudável.
 
-**Quanto tempo dura o tratamento?**
+### Quanto tempo dura o tratamento?
+
 O tempo varia conforme a intensidade do esgotamento e a resposta de cada pessoa. Alguns casos demandam alguns meses; outros, um acompanhamento mais longo para elaboração profunda.
 
-**A terapia online funciona para burnout?**
+### A terapia online funciona para burnout?
+
 Sim. Sessões por videoconferência oferecem o mesmo acolhimento técnico para quem tem dificuldades de locomoção ou prefere o atendimento de casa.
 
 ---

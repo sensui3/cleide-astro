@@ -98,16 +98,20 @@ Se você se reconheceu em vários sinais, entenda melhor a [diferença entre med
 
 ## Perguntas Frequentes
 
-**Preciso estar em crise para começar a terapia?**
+### Preciso estar em crise para começar a terapia?
+
 Não. A terapia pode ser iniciada quando você percebe que algo não vai bem, mesmo sem um quadro agudo. A intervenção precoce evita a cronificação do sofrimento.
 
-**A terapia online funciona?**
+### A terapia online funciona?
+
 Sim. Sessões por videoconferência oferecem a mesma escuta técnica para quem tem dificuldades de locomoção ou prefere o acolhimento de casa.
 
-**Quanto tempo dura o tratamento?**
+### Quanto tempo dura o tratamento?
+
 O tempo varia conforme a intensidade do quadro e os objetivos de cada pessoa. Alguns casos demandam alguns meses; outros, um acompanhamento mais longo para elaboração profunda.
 
-**E se eu não souber o que falar nas sessões?**
+### E se eu não souber o que falar nas sessões?
+
 Não há roteiro rígido. O papel do terapeuta é ajudar você a encontrar o que é relevante. Mesmo o silêncio ou a aparente falta de assunto podem conter material importante para o trabalho analítico.
 
 ---

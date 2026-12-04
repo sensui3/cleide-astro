@@ -72,16 +72,20 @@ Controlar o sintoma com técnicas rápidas pode trazer alívio momentâneo, mas 
 
 ## Perguntas Frequentes
 
-**A psicanálise substitui o tratamento psiquiátrico com remédios?**
+### A psicanálise substitui o tratamento psiquiátrico com remédios?
+
 Eles atuam em conjunto. Em quadros agudos e incapacitantes de ansiedade, a medicação receitada pelo psiquiatra alivia o sofrimento extremo para que a psicanálise e a psicoterapia possam trabalhar as causas reais, prevenindo recaídas a longo prazo.
 
-**A terapia online é indicada para ansiedade?**
+### A terapia online é indicada para ansiedade?
+
 Sim. Sessões por videoconferência oferecem a mesma escuta técnica para quem tem dificuldades de locomoção ou prefere o acolhimento de casa.
 
-**Quanto tempo leva para sentir os primeiros resultados?**
+### Quanto tempo leva para sentir os primeiros resultados?
+
 O tempo varia conforme a intensidade do quadro e a resposta de cada indivíduo. Muitos pacientes relatam alívio já nas primeiras semanas, mas a elaboração profunda demanda continuidade e regularidade.
 
-**O psicanalista fica calado e só escuta?**
+### O psicanalista fica calado e só escuta?
+
 A escuta é fundamental, mas o analista é ativo: faz interpretações, questiona pontos cegos, aponta padrões repetitivos e maneja a transferência, os sentimentos que o paciente direciona ao analista.
 
 ---

@@ -1,0 +1,230 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - link "Home" [ref=f4e4] [cursor=pointer]:
+        - /url: /
+        - img "Dra. Cleide Sarkis" [ref=f4e5]
+      - button "Abrir menu" [ref=f4e6] [cursor=pointer]
+  - main [ref=f4e10]:
+    - article [ref=f4e11]:
+      - generic [ref=f4e12]:
+        - generic [ref=f4e13]:
+          - link "Psicóloga" [ref=f4e14] [cursor=pointer]:
+            - /url: /categoria/psicologa/
+          - generic [ref=f4e16]: 04/12/2026
+        - heading "Estresse ou Burnout? Como Diferenciar o Cansaço Comum do Esgotamento Profissional" [level=1] [ref=f4e17]
+        - img "Comparação entre estresse comum e síndrome de burnout no ambiente de trabalho" [ref=f4e19]
+      - generic [ref=f4e20]:
+        - heading "O que é estresse comum" [level=2] [ref=f4e21]
+        - paragraph [ref=f4e22]: O estresse é uma reação natural do corpo diante de pressões ou desafios. Ele costuma surgir em resposta a uma demanda específica — um prazo apertado, uma entrega importante, um problema a resolver — e tende a diminuir quando a situação se resolve ou após um período de descanso.
+        - paragraph [ref=f4e23]: Quem está estressado ainda sente cansaço, mas consegue se recuperar com finais de semana, férias ou momentos de lazer. O sono pode ficar mais leve, mas volta ao normal quando a pressão passa.
+        - heading "O que é burnout" [level=2] [ref=f4e24]
+        - paragraph [ref=f4e25]: O burnout (síndrome do esgotamento profissional) é diferente. Não é apenas cansaço após um período intenso. É um estado de esgotamento emocional, físico e mental que persiste mesmo depois de descanso, acompanhado de sensação de vazio, cinismo e perda de significado no trabalho.
+        - paragraph [ref=f4e26]: A Organização Mundial da Saúde (OMS) inclui o burnout na Classificação Internacional de Doenças (CID-11) como fenômeno relacionado ao trabalho, não como condição médica isolada, mas como fator que influencia a saúde.
+        - heading "Diferenças entre estresse e burnout" [level=2] [ref=f4e27]
+        - generic [ref=f4e28]:
+          - generic [ref=f4e29]:
+            - heading "Estresse comum" [level=4] [ref=f4e30]
+            - list [ref=f4e31]:
+              - listitem [ref=f4e32]: Surgido por uma demanda específica
+              - listitem [ref=f4e33]: Melhora com repouso e lazer
+              - listitem [ref=f4e34]: Cansaço, mas ainda há energia para reagir
+              - listitem [ref=f4e35]: Ansiedade relacionada a prazos e entregas
+              - listitem [ref=f4e36]: Sensação de pressão, mas ainda há envolvimento
+          - generic [ref=f4e37]:
+            - heading "Burnout" [level=4] [ref=f4e38]
+            - list [ref=f4e39]:
+              - listitem [ref=f4e40]: Surgido por exposição prolongada a condições de trabalho inadequadas
+              - listitem [ref=f4e41]: Persiste mesmo em férias e fins de semana
+              - listitem [ref=f4e42]: Exaustão que não passa com sono
+              - listitem [ref=f4e43]: Desencanto, cinismo e desapego em relação ao trabalho
+              - listitem [ref=f4e44]: Sensação de vazio e perda de realização pessoal
+        - 'heading "Exemplos concretos de rotina: estresse vs. burnout" [level=2] [ref=f4e45]'
+        - paragraph [ref=f4e46]: "No dia a dia, a diferença entre os dois estados fica mais clara em situações cotidianas:"
+        - paragraph [ref=f4e47]:
+          - strong [ref=f4e48]: Estresse comum
+        - paragraph [ref=f4e49]: Uma professora tem uma semana de provas para corrigir e reuniões de pais marcadas. Ela dorme menos, acorda cansada e sente o coração acelerado ao pensar na lista de tarefas. No fim de semana, consegue descansar, sair com a família e volta na segunda com energia renovada para enfrentar a rotina.
+        - paragraph [ref=f4e50]: Um médico de plantão tem um turno longo e exaustivo. No final da escala, sente as pernas doloridas e a mente confusa, mas após dois dias de folga consegue dormir bem e retornar ao trabalho sem sentimento de rejeição pelo ambiente.
+        - paragraph [ref=f4e51]:
+          - strong [ref=f4e52]: Burnout
+        - paragraph [ref=f4e53]: Um contador passa meses fechando balanços com prazos impossíveis e cobranças constantes do setor financeiro. Mesmo nos finais de semana, acorda com angústia antecipatória sobre a semana que vem. Nas férias, não consegue relaxar porque a cabeça continua no trabalho. Ao voltar, sente que nada do que faz tem valor e evita conversar com os colegas.
+        - paragraph [ref=f4e54]: Uma enfermeira trabalha em um pronto-socorro com escala sobrecarregada e pouca equipe. Depois de um ano nesse ritmo, sente exaustão que o sono não repara. Começa a tratar os pacientes com indiferença, evita tirar dúvidas dos novos colegas e chega a sentir náuseas ao pensar em entrar no hospital.
+        - paragraph [ref=f4e55]: O estresse passa quando a pressão acaba. O burnout permanece mesmo quando a demanda externa diminui.
+        - heading "Fatores de risco profissionais" [level=2] [ref=f4e56]
+        - paragraph [ref=f4e57]: "Algumas profissões e ambientes de trabalho expõem mais quem neles atua ao risco de burnout:"
+        - heading "Por categoria profissional" [level=3] [ref=f4e58]
+        - list [ref=f4e59]:
+          - listitem [ref=f4e60]:
+            - strong [ref=f4e61]: "Professores:"
+            - text: carga horária extensa, baixa autonomia e pressão constante por resultados;
+          - listitem [ref=f4e62]:
+            - strong [ref=f4e63]: "Profissionais de saúde:"
+            - text: médicos, enfermeiros e técnicos que lidam com sofrimento, escalas exaustivas e decisões de vida ou morte;
+          - listitem [ref=f4e64]:
+            - strong [ref=f4e65]: "Policiais e bombeiros:"
+            - text: situações de risco e cultura que desencoraja a expressão de vulnerabilidade;
+          - listitem [ref=f4e66]:
+            - strong [ref=f4e67]: "Bancários e setor financeiro:"
+            - text: metas agressivas e controle rígido de desempenho;
+          - listitem [ref=f4e68]:
+            - strong [ref=f4e69]: "Tecnologia e call center:"
+            - text: monitoramento constante, metas quantitativas e pouca pausa entre tarefas.
+        - heading "Por fator organizacional" [level=3] [ref=f4e70]
+        - paragraph [ref=f4e71]: "Além da profissão, aumentam o risco:"
+        - list [ref=f4e72]:
+          - listitem [ref=f4e73]: Falta de reconhecimento pelo trabalho realizado;
+          - listitem [ref=f4e74]: Liderança autoritária e ausência de feedback;
+          - listitem [ref=f4e75]: Sobrecarga de funções sem correspondência de recursos;
+          - listitem [ref=f4e76]: Dificuldade de separar vida profissional e pessoal, especialmente no trabalho remoto, onde os limites entre casa e escritório se tornam difusos.
+        - heading "O que acontece se o burnout não for tratado" [level=2] [ref=f4e77]
+        - paragraph [ref=f4e78]: Quando ignorado, o burnout avança e afeta mais que o trabalho.
+        - paragraph [ref=f4e79]: O esgotamento se espalha para a vida pessoal. A pessoa se isola de amigos e familiares, perde o interesse por hobbies e passa a ver o lazer como mais uma obrigação. O sono piora, o apetite muda e surgem sintomas físicos sem causa orgânica, como dores de cabeça, tensão muscular e problemas digestivos.
+        - paragraph [ref=f4e80]: A saúde mental se deteriora. O desânimo pode evoluir para quadros de depressão e transtornos de ansiedade. O cinismo vira ressentimento, e a sensação de vazio dificulta qualquer plano para o futuro.
+        - paragraph [ref=f4e81]: Na vida profissional, o desempenho cai, os erros aumentam e a ausência recorrente pode levar a advertências ou ao afastamento. Em casos graves, a pessoa sente que não tem mais forças para continuar na carreira e pode abandonar a profissão sem um plano de transição.
+        - paragraph [ref=f4e82]: Tratar o burnout não é luxo. É necessário para impedir que o esgotamento avance e comprometa a saúde física e psíquica a longo prazo.
+        - heading "Etapas do acompanhamento clínico" [level=2] [ref=f4e83]
+        - paragraph [ref=f4e84]: "O tratamento do burnout segue um caminho estruturado, respeitando o ritmo de cada pessoa:"
+        - list [ref=f4e85]:
+          - listitem [ref=f4e86]:
+            - paragraph [ref=f4e87]:
+              - strong [ref=f4e88]: "Acolhimento inicial:"
+              - text: escuta da queixa, histórico dos sintomas e dos fatores de estresse no trabalho. O profissional entende como o esgotamento começou e o que o sustenta.
+          - listitem [ref=f4e89]:
+            - paragraph [ref=f4e90]:
+              - strong [ref=f4e91]: "Avaliação clínica:"
+              - text: identificação dos sintomas físicos, emocionais e comportamentais. O profissional verifica se há necessidade de encaminhamento médico para sintomas como insônia severa, taquicardia ou sintomas depressivos.
+          - listitem [ref=f4e92]:
+            - paragraph [ref=f4e93]:
+              - strong [ref=f4e94]: "Estabilização:"
+              - text: construção de recursos para lidar com o esgotamento imediato. Isso pode incluir limites no trabalho, organização de rotinas de descanso e estratégias para reduzir a ansiedade antecipatória.
+          - listitem [ref=f4e95]:
+            - paragraph [ref=f4e96]:
+              - strong [ref=f4e97]: "Trabalho analítico:"
+              - text: investigação dos padrões inconscientes que sustentam o esgotamento — como a dificuldade de dizer não, a busca por validação externa e a autoexigência desmedida. A fala livre ajuda a nomear esses conflitos.
+          - listitem [ref=f4e98]:
+            - paragraph [ref=f4e99]:
+              - strong [ref=f4e100]: "Elaboração e ressignificação:"
+              - text: o paciente compreende o que o trabalho representa em sua vida e reconstrói uma relação mais saudável com a profissão, com limites claros e expectativas realistas.
+          - listitem [ref=f4e101]:
+            - paragraph [ref=f4e102]:
+              - strong [ref=f4e103]: "Reintegração gradual:"
+              - text: retorno ao trabalho ou transição para uma nova carreira, com acompanhamento para evitar recaídas e consolidar os aprendizados do tratamento.
+        - paragraph [ref=f4e104]: O acompanhamento pode ocorrer presencialmente ou online, com sigilo absoluto e frequência definida em conjunto com o paciente.
+        - heading "Perguntas frequentes" [level=2] [ref=f4e105]
+        - heading "Estresse e burnout são a mesma coisa?" [level=3] [ref=f4e106]
+        - paragraph [ref=f4e107]: Não. O estresse é uma reação temporária a uma pressão específica. O burnout é um esgotamento prolongado que persiste mesmo após o descanso.
+        - heading "Todo trabalhador estressado vai desenvolver burnout?" [level=3] [ref=f4e108]
+        - paragraph [ref=f4e109]: Não. O burnout surge quando o estresse crônico encontra condições de trabalho inadequadas e falta de recursos para enfrentá-lo. Nem todo estresse vira burnout, mas todo burnout tem raízes em estresse não elaborado.
+        - heading "Preciso me afastar do trabalho para tratar o burnout?" [level=3] [ref=f4e110]
+        - paragraph [ref=f4e111]: Nem sempre. O afastamento pode ser necessário em casos avançados, mas muitas pessoas conseguem tratar o esgotamento com limites, reorganização de rotina e acompanhamento clínico sem interromper o trabalho.
+        - heading "O burnout tem cura?" [level=3] [ref=f4e112]
+        - paragraph [ref=f4e113]: O burnout não é uma doença com cura imediata, mas é tratável. Com acompanhamento profissional, a pessoa se recupera, reconstrói recursos internos e aprende a lidar com o trabalho de forma mais saudável.
+        - heading "Quanto tempo dura o tratamento?" [level=3] [ref=f4e114]
+        - paragraph [ref=f4e115]: O tempo varia conforme a intensidade do esgotamento e a resposta de cada pessoa. Alguns casos demandam alguns meses; outros, um acompanhamento mais longo para elaboração profunda.
+        - heading "A terapia online funciona para burnout?" [level=3] [ref=f4e116]
+        - paragraph [ref=f4e117]: Sim. Sessões por videoconferência oferecem o mesmo acolhimento técnico para quem tem dificuldades de locomoção ou prefere o atendimento de casa.
+        - separator [ref=f4e118]
+        - paragraph [ref=f4e119]:
+          - emphasis [ref=f4e120]: Dra. Cleide Salem Sarkis
+          - text: Psicóloga e PsicanalistaAtendimento clínico especializado em ansiedade e esgotamento profissional há mais de 35 anos em São Paulo e online.
+        - paragraph [ref=f4e121]:
+          - text: "Textos relacionados:"
+          - 'link "Burnout: 10 sinais de que você pode estar com essa síndrome" [ref=f4e122] [cursor=pointer]':
+            - /url: /blog/sindrome-de-burnout-10-sinais/
+          - text: e
+          - link "Terapia para Burnout e Estresse Profissional" [ref=f4e123] [cursor=pointer]:
+            - /url: /terapia-burnout/
+          - text: .
+      - generic [ref=f4e124]:
+        - link "Voltar para o blog" [ref=f4e125] [cursor=pointer]:
+          - /url: /blog/
+        - generic [ref=f4e127]:
+          - generic [ref=f4e128]: "Compartilhar:"
+          - button [ref=f4e130] [cursor=pointer]
+  - contentinfo [ref=f4e132]:
+    - generic [ref=f4e133]:
+      - generic [ref=f4e134]:
+        - generic [ref=f4e135]:
+          - link [ref=f4e136] [cursor=pointer]:
+            - /url: /
+            - img "Dra. Cleide Sarkis" [ref=f4e137]
+          - paragraph [ref=f4e138]: Psicanalista Clínica com mais de 35 anos de experiência em abordagens integrativas e humanizadas. CRP 06/05750.
+          - generic:
+            - link "WhatsApp":
+              - /url: https://wa.me/5511998059125?text=Ol%C3%A1%20Dra.%20Cleide%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20consultas%20de%20psican%C3%A1lise.
+        - generic [ref=f4e139]:
+          - heading "Navegação" [level=3] [ref=f4e140]
+          - list [ref=f4e141]:
+            - listitem [ref=f4e142]:
+              - link "Home" [ref=f4e143] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f4e144]:
+              - link "Como Funciona" [ref=f4e145] [cursor=pointer]:
+                - /url: /primeira-sessao/
+            - listitem [ref=f4e146]:
+              - link "Sobre" [ref=f4e147] [cursor=pointer]:
+                - /url: /sobre/
+            - listitem [ref=f4e148]:
+              - link "Tratamentos" [ref=f4e149] [cursor=pointer]:
+                - /url: /tratamentos/
+            - listitem [ref=f4e150]:
+              - link "Convênios & Reembolso" [ref=f4e151] [cursor=pointer]:
+                - /url: /reembolso-convenios/
+            - listitem [ref=f4e152]:
+              - link "Blog" [ref=f4e153] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=f4e154]:
+              - link "Contato" [ref=f4e155] [cursor=pointer]:
+                - /url: /contato/
+        - generic [ref=f4e156]:
+          - heading "Regiões" [level=3] [ref=f4e157]
+          - list [ref=f4e158]:
+            - listitem [ref=f4e159]:
+              - link "Avenida Paulista" [ref=f4e160] [cursor=pointer]:
+                - /url: /psicanalise-avenida-paulista/
+            - listitem [ref=f4e161]:
+              - link "Bela Vista" [ref=f4e162] [cursor=pointer]:
+                - /url: /psicanalise-bela-vista/
+            - listitem [ref=f4e163]:
+              - link "Paraíso" [ref=f4e164] [cursor=pointer]:
+                - /url: /psicanalise-paraiso/
+            - listitem [ref=f4e165]:
+              - link "Vila Mariana" [ref=f4e166] [cursor=pointer]:
+                - /url: /psicanalise-vila-mariana/
+            - listitem [ref=f4e167]:
+              - link "São Paulo" [ref=f4e168] [cursor=pointer]:
+                - /url: /psicanalise-sao-paulo/
+        - generic [ref=f4e169]:
+          - heading "Atendimento" [level=3] [ref=f4e170]
+          - list [ref=f4e171]:
+            - listitem [ref=f4e172]:
+              - generic [ref=f4e174]:
+                - paragraph [ref=f4e175]: Segunda - Sexta
+                - paragraph [ref=f4e176]: 08:00 – 20:00
+            - listitem [ref=f4e177]:
+              - generic [ref=f4e179]:
+                - paragraph [ref=f4e180]: Sábado
+                - paragraph [ref=f4e181]: 09:00 – 13:00
+        - generic [ref=f4e182]:
+          - heading "Localização" [level=3] [ref=f4e183]
+          - list [ref=f4e184]:
+            - listitem [ref=f4e185]:
+              - generic [ref=f4e187]:
+                - paragraph [ref=f4e188]: Av. Paulista, 509 - Conj. 1513Bela Vista, São Paulo - SP
+                - paragraph [ref=f4e189]: Psicanálise na Bela Vista, Paraíso, Vila Mariana e Jardins.
+                - link "Ver no Google Maps →" [ref=f4e190] [cursor=pointer]:
+                  - /url: https://share.google/Cc5TiToMQvi6ONl21
+            - listitem [ref=f4e191]:
+              - paragraph [ref=f4e193]: (11) 99805-9125
+      - generic [ref=f4e194]:
+        - paragraph [ref=f4e195]: © 2026 Cleide Salem Sarkis • Todos os direitos reservados
+        - generic [ref=f4e196]:
+          - link "Privacidade" [ref=f4e197] [cursor=pointer]:
+            - /url: /privacidade/
+          - link "Termos de Uso" [ref=f4e198] [cursor=pointer]:
+            - /url: /termos/
+  - generic:
+    - link "Falar no WhatsApp" [ref=f4e199] [cursor=pointer]:
+      - /url: https://wa.me/5511998059125?text=Ol%C3%A1%20Dra.%20Cleide%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20consultas%20de%20psican%C3%A1lise.
+      - generic: Posso te ajudar?
+    - button "Voltar para o topo"

@@ -66,13 +66,21 @@ A ansiedade cotidiana está vinculada a motivos discerníveis (uma entrevista de
 
 ## Perguntas Frequentes
 
-**Uma crise de pânico pode causar a morte?** Não. Embora a sensação seja aterradora, a crise representa uma resposta fisiológica extrema de defesa, sem risco de parada cardíaca em indivíduos com coração saudável.
+### Uma crise de pânico pode causar a morte?
 
-**É possível ter apenas um episódio na vida?** Sim. Algumas pessoas vivenciam uma crise isolada em momentos de luto ou estresse agudo, sem desenvolver o transtorno completo.
+Não. Embora a sensação seja aterradora, a crise representa uma resposta fisiológica extrema de defesa, sem risco de parada cardíaca em indivíduos com coração saudável.
 
-**A psicoterapia funciona na modalidade online?** Sim. A escuta técnica e as orientações clínicas de estabilização são igualmente eficazes por videochamada.
+### É possível ter apenas um episódio na vida?
 
-**A hipnose clínica pode ajudar a interromper as crises de pânico?** Sim. A hipnose clínica atua na interrupção do ciclo do "medo de ter medo", fornecendo técnicas de respiração para desacelerar os batimentos cardíacos e diminuir a resposta de alarme do corpo.
+Sim. Algumas pessoas vivenciam uma crise isolada em momentos de luto ou estresse agudo, sem desenvolver o transtorno completo.
+
+### A psicoterapia funciona na modalidade online?
+
+Sim. A escuta técnica e as orientações clínicas de estabilização são igualmente eficazes por videochamada.
+
+### A hipnose clínica pode ajudar a interromper as crises de pânico?
+
+Sim. A hipnose clínica atua na interrupção do ciclo do "medo de ter medo", fornecendo técnicas de respiração para desacelerar os batimentos cardíacos e diminuir a resposta de alarme do corpo.
 
 Caso sinta dor torácica aguda que irradie para o braço esquerdo ou perda de consciência, a avaliação médica de emergência em pronto-socorro deve ser priorizada para descartar intercorrências cardiovasculares.
 
