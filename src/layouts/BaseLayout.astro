@@ -1,13 +1,10 @@
 ---
-import { ClientRouter } from 'astro:transitions';
 import SEO from '../components/SEO.astro';
 import FloatingCTA from '../components/FloatingCTA.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
 import '../styles/tokens.css';
-
-import logo from '../assets/cleide-sarkis-logo.svg';
 
 interface Props {
   title: string;
@@ -32,27 +29,26 @@ const {
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <link rel="icon" type="image/x-icon" href="/images/cleide-icon.ico" />
     <link rel="shortcut icon" href="/images/cleide-icon.ico" />
     <link rel="apple-touch-icon" href="/images/cleide-icon.ico" />
     <SEO {title} {description} {image} {structuredData} />
     
     <!-- Preload fonts to avoid layout shift -->
-    <link rel="preload" href={logo.src} as="image" type="image/svg+xml" />
     <link rel="preload" href="/fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/fraunces-300-italic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/dm-sans-400.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/dm-sans-500.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/dm-sans-700.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body class="bg-white text-slate-900 font-body antialiased selection:bg-brand-100 selection:text-brand-900">
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
     {showHeader && (
       <slot name="header">
         <Header />
       </slot>
     )}
     
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
       <slot />
     </main>
     
@@ -67,53 +63,68 @@ const {
      <Analytics />
      
      <style is:global>
-      :root {
-        scroll-behavior: smooth;
+      @media (prefers-reduced-motion: no-preference) {
+        :root {
+          scroll-behavior: smooth;
+        }
       }
 
-      /* Scroll Animation for Header Shadow (Modern CSS) */
+      /* Header shadow on scroll (progressive enhancement) */
       @keyframes header-shadow {
         from { box-shadow: none; border-bottom-color: transparent; }
         to { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); border-bottom-color: var(--color-slate-50); }
       }
 
-      #main-header {
-        animation: header-shadow 0.1s linear both;
-        animation-timeline: scroll();
-        animation-range: 0 50px;
+      @media (prefers-reduced-motion: no-preference) {
+        @supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+          #main-header {
+            animation: header-shadow 0.1s linear both;
+            animation-timeline: scroll();
+            animation-range: 0 50px;
+          }
+        }
       }
 
-      /* Back to Top Visibility */
-      @keyframes back-to-top-anim {
-        from { opacity: 0; transform: translateY(20px); pointer-events: none; }
-        to { opacity: 1; transform: translateY(0); pointer-events: auto; }
-      }
-
+      /* Back to Top: toggled with JS (.is-visible) so it works in every browser */
       #back-to-top {
-        animation: back-to-top-anim 0.1s linear both;
-        animation-timeline: scroll();
-        animation-range: 0 500px;
-      }
-
-      /* Reveal Animations */
-      .reveal {
         opacity: 0;
-        transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        pointer-events: none;
+        transition: opacity 0.2s var(--transition-smooth);
       }
 
-      .reveal.active {
+      #back-to-top.is-visible {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      /* Reveal Animations: only hide content when JS is available */
+      html.js .reveal {
+        opacity: 0;
+        transition: opacity 0.8s var(--transition-smooth);
+      }
+
+      html.js .reveal.active {
         opacity: 1;
       }
 
-      [data-aos] {
+      html.js [data-aos] {
         opacity: 0;
         transform: translateY(20px);
-        transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        transition: opacity 0.6s var(--transition-smooth), transform 0.6s var(--transition-smooth);
       }
 
-      [data-aos].aos-animate {
+      html.js [data-aos].aos-animate {
         opacity: 1;
         transform: translateY(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html.js .reveal,
+        html.js [data-aos] {
+          opacity: 1 !important;
+          transform: none !important;
+          transition: none !important;
+        }
       }
       
       /* Accessibility: focus indicator */

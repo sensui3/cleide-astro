@@ -30,7 +30,7 @@ const whatsappUrl = getWhatsappUrl(pathname);
     </a>
 
     <!-- Desktop Nav -->
-    <nav class="hidden lg:flex items-center gap-12">
+    <nav aria-label="Principal" class="hidden lg:flex items-center gap-12">
       {menuItems.map(item => (
         <a href={item.href} class="text-label hover:text-brand-500 transition-colors">
           {item.label}
@@ -53,22 +53,23 @@ const whatsappUrl = getWhatsappUrl(pathname);
   </div>
 </header>
 
-<!-- Mobile Menu — fora do header para evitar problemas de stacking context -->
-<div 
-  id="mobile-menu" 
-  aria-hidden="true"
-  class="fixed inset-0 bg-white z-[9999] flex flex-col items-center justify-center gap-10 p-12 translate-x-full invisible transition-[transform,visibility] duration-[450ms] [transition-timing-function:cubic-bezier(0.4,0,0.2,1)] will-change-transform"
+<!-- Mobile Menu — native <dialog> modal: foco, Esc e inert nativos -->
+<dialog
+  id="mobile-menu"
+  aria-label="Menu de navegação"
+  class="fixed inset-0 m-0 h-full w-full max-h-none max-w-none border-0 bg-white p-12 backdrop:bg-slate-900/40"
 >
   <!-- Fecha ao clicar fora dos links -->
   <button 
     id="mobile-menu-close" 
     aria-label="Fechar menu"
+    autofocus
     class="absolute top-6 right-6 bg-transparent border-none cursor-pointer p-2"
   >
     <span class="i-lucide-x" style="font-size: 1.5rem; color: #002952; display: block;"></span>
   </button>
 
-  <nav class="flex flex-col items-center gap-8">
+  <nav aria-label="Menu móvel" class="flex flex-col items-center gap-8">
     {menuItems.map(item => (
       <a 
         href={item.href} 
@@ -90,7 +91,17 @@ const whatsappUrl = getWhatsappUrl(pathname);
     <span class="i-mdi-whatsapp text-2xl"></span>
     Quero dar o primeiro passo
   </a>
-</div>
+</dialog>
+
+<style>
+  #mobile-menu[open] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+  }
+</style>
 
 <script>
   function initHeader() {
@@ -102,15 +113,10 @@ const whatsappUrl = getWhatsappUrl(pathname);
     const bar2 = document.getElementById('bar-2');
     const bar3 = document.getElementById('bar-3');
 
-    if (!btn || !menu) return;
-
-    let isOpen = false;
+    if (!(btn instanceof HTMLButtonElement) || !(menu instanceof HTMLDialogElement)) return;
 
     function openMenu() {
-      isOpen = true;
-      menu.classList.remove('translate-x-full');
-      menu.classList.remove('invisible');
-      menu.setAttribute('aria-hidden', 'false');
+      menu.showModal();
       btn.setAttribute('aria-expanded', 'true');
       btn.setAttribute('aria-label', 'Fechar menu');
       // Animate bars to X
@@ -120,34 +126,36 @@ const whatsappUrl = getWhatsappUrl(pathname);
       document.body.style.overflow = 'hidden';
     }
 
-    function closeMenu() {
-      isOpen = false;
-      menu.classList.add('translate-x-full');
-      menu.classList.add('invisible');
-      menu.setAttribute('aria-hidden', 'true');
+    // Runs for <dialog>.close(), the native Escape key and the close button.
+    function onClosed() {
       btn.setAttribute('aria-expanded', 'false');
       btn.setAttribute('aria-label', 'Abrir menu');
-      // Reset bars
       if (bar1) bar1.style.transform = 'none';
       if (bar2) { bar2.style.opacity = '1'; bar2.style.transform = 'none'; }
       if (bar3) bar3.style.transform = 'none';
       document.body.style.overflow = '';
     }
 
+    function closeMenu() {
+      if (menu.open) menu.close();
+      else onClosed();
+    }
+
     function toggleMenu() {
-      if (isOpen) {
-        closeMenu();
-      } else {
-        openMenu();
-      }
+      if (menu.open) closeMenu();
+      else openMenu();
     }
 
     btn.addEventListener('click', toggleMenu);
     if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+    menu.addEventListener('close', onClosed);
+    menu.addEventListener('click', (event) => {
+      if (event.target === menu) closeMenu();
+    });
     
     links.forEach(link => {
       link.addEventListener('click', () => {
-        if (isOpen) closeMenu();
+        if (menu.open) closeMenu();
       });
     });
   }

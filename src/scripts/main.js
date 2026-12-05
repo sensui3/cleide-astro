@@ -1,9 +1,3 @@
-// Desativa a memória de scroll do navegador e força o topo em todos os carregamentos
-if (typeof window !== 'undefined' && 'scrollRestoration' in history) {
-    history.scrollRestoration = 'manual';
-    window.scrollTo(0, 0);
-}
-
 // Global initialization for Cleide Sarkis website
 export const setupRevealObserver = () => {
     const observer = new IntersectionObserver((entries) => {
@@ -80,8 +74,6 @@ export const setupWhatsAppTracking = () => {
                 page_path: window.location.pathname
             });
         }
-
-        console.log(`[Analytics] Conversão WhatsApp registrada: [${location}] - ${buttonText}`);
     }, { passive: true });
 };
 
@@ -89,9 +81,6 @@ export const setupWhatsAppTracking = () => {
 const initAll = () => {
     setupRevealObserver();
     setupWhatsAppTracking();
-
-    // Log for debugging performance
-    console.log('✨ [Cleide Sarkis] Scripts otimizados e rastreamento de conversão carregados.');
 };
 
 // Run on load
